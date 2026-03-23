@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <title>PIZZA by the SLICE</title>
+</head>
+
+<body>
+     <div class="welcome-banner">
+          <h2>WELCOME TO</h2>
+          <h1>PIZZA by the SLICE</h1>
+          <p>We offer a customizable pizza for you</p>
+     </div>
+
+     <form action="#" method="POST">
+          <!-- Personal Details -->
+          <fieldset>
+               <label for="personal-info">Customer Information</label><br>
+
+          
+               <label for="fullname">Full Name</label><br>
+               <input type="text" id="fullname" name="fullname" minlength="5" maxlength="60" placeholder="Enter your fullname" required><br>
+  	       
+	       <label for="email">Email</label><br>
+               <input type="text" id="email" name="email" placeholder="Enter your email">
+
+               <label for="phone">Phone Number</label><br>
+               <input type="tel" id="phone" name="phone" min="7" max="11">
+
+               <label for="age">Age</label><br>
+               <input type="number" id="age" name="age" min="13" max="99" placeholder="13">
+          </fieldset>
+
+          <!-- Pizza Size -->
+          <fieldset>
+               <label for="size">Pizza Size<label><br>
+
+               <p>-- Chose your pizza size --</p>
+               <input type="radio" id="small" name="small" value="small">
+               <label for="small">Small</label><br>
+               <input type="radio" id="medium" name="medium" value="medium" default>
+               <label for="medium">Medium</label><br>
+               <input type="radio" id="large" name="large" value="large">
+               <label for="large">Large</label><br>
+               <input type="radio" id="xl" name="xl" value="xl">
+               <label for="xl">Extra Large</label><br>
+          </fieldset>
+
+          <!-- Crust Type -->
+          <fieldset>
+               <label for="crust">Crust Type<label><br>
+
+               <select name="crust" id="crust">
+                    <option value="crust" disabled>-- Choose a crust --</option>
+                    <option value="thin">Thin</option>
+                    <option value="thick">Thick</option>
+                    <option value="stuffed">Stuffed</option>
+                    <option value="gluye-free">Gluten-Free</option>
+               </select>          
+          </fieldset>
+
+          <!-- Sauce -->
+          <fieldset>
+               <label for="sauce">Sauce<label><br>
+
+               <select name="sauce" id="sauce">
+                    <option value="sauce" disabled>-- Choose your sauce --</option>
+                    <optgroup label="Classic">
+                         <option value="tomato">Tomato</option>
+                         <option value="garlic-white">Gralic White</option>
+                    </optgroup>
+                    
+                    <optgroup label="Special">
+                         <option value="pesto">Pesto</option>
+                         <option value="barbecue">Barbecue</option>
+                    </optgroup>
+               </select>
+          </fieldset>
+
+          <!-- Toppings -->
+          <fieldset>
+               <label for="toppings">Toppings<label><br>
+
+               <input type="checkbox" id="cheese" name="cheese" value="cheese" default>
+               <label for="cheese" disabled>Cheese</label><br>
+               <input type="checkbox" id="pepperoni" name="pepperoni" value="pepperoni">
+               <label for="pepperoni">Pepperoni</label><br>
+               <input type="checkbox" id="mushrooms" name="mushrooms" value="mushrooms">
+               <label for="mushrooms">Mushrooms</label><br>
+               <input type="checkbox" id="onions" name="onions" value="onions">
+               <label for="onions">Onions</label><br>
+               <input type="checkbox" id="bell-pepper" name="bell-pepper" value="bell-pepper">
+               <label for="bell-pepper">Bell Pepper</label><br>
+               <input type="checkbox" id="olives" name="olives" value="olives">
+               <label for="olives">Olives</label><br>
+               <input type="checkbox" id="bacon" name="bacon" value="bacon">
+               <label for="bacon">Bacon</label><br>
+               <input type="checkbox" id="pineapple" name="pineapple" value="pineapple" title="Warning: Pineapple on pizza is controversial!">
+               <label for="pineapple">Pineapple</label><br>
+          </fieldset>
+
+          <!-- Delivery Method -->
+          <fieldset>
+               <label for="delivery">Delivery Method<label><br>
+
+               <input type="radio" id="store" name="store" value="store">
+               <label for="store">Store Pickup</label><br>
+               <input type="radio" id="home" name="home" value="home">
+               <label for="home">Home Delivery<label><br>
+          </fieldset>
+     </form>
+     
+</body>
+</html>
